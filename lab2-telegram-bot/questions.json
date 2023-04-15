@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Какой тип данных в Python является неизменяемым?",
+    "options": [
+      {"text": "Список (list)", "correct": false},
+      {"text": "Словарь (dict)", "correct": false},
+      {"text": "Кортеж (tuple)", "correct": true},
+      {"text": "Множество (set)", "correct": false}
+    ]
+  },
+  {
+    "question": "Что вернёт выражение len('Python')?",
+    "options": [
+      {"text": "5", "correct": false},
+      {"text": "6", "correct": true},
+      {"text": "7", "correct": false},
+      {"text": "Ошибку", "correct": false}
+    ]
+  },
+  {
+    "question": "Какой оператор используется для целочисленного деления?",
+    "options": [
+      {"text": "/", "correct": false},
+      {"text": "//", "correct": true},
+      {"text": "%", "correct": false},
+      {"text": "**", "correct": false}
+    ]
+  },
+  {
+    "question": "Что делает конструкция with при работе с файлами?",
+    "options": [
+      {"text": "Открывает файл только для чтения", "correct": false},
+      {"text": "Закрывает файл автоматически по выходу из блока", "correct": true},
+      {"text": "Создаёт копию файла", "correct": false},
+      {"text": "Блокирует файл от других процессов", "correct": false}
+    ]
+  },
+  {
+    "question": "Какая структура данных работает по принципу LIFO?",
+    "options": [
+      {"text": "Очередь (queue)", "correct": false},
+      {"text": "Стек (stack)", "correct": true},
+      {"text": "Связный список", "correct": false},
+      {"text": "Дерево", "correct": false}
+    ]
+  },
+  {
+    "question": "Что произойдёт при изменении списка во время итерации по нему?",
+    "options": [
+      {"text": "Ничего, итерация продолжится корректно", "correct": false},
+      {"text": "Python выбросит RuntimeError", "correct": false},
+      {"text": "Часть элементов может быть пропущена", "correct": true},
+      {"text": "Список автоматически скопируется", "correct": false}
+    ]
+  },
+  {
+    "question": "Что делает метод dict.get(key, default)?",
+    "options": [
+      {"text": "Возвращает значение по ключу или default, если ключа нет", "correct": true},
+      {"text": "Добавляет ключ со значением default", "correct": false},
+      {"text": "Удаляет ключ и возвращает его значение", "correct": false},
+      {"text": "Выбрасывает KeyError, если ключа нет", "correct": false}
+    ]
+  },
+  {
+    "question": "Какой результат даст 2 ** 3 ** 2?",
+    "options": [
+      {"text": "64", "correct": false},
+      {"text": "512", "correct": true},
+      {"text": "36", "correct": false},
+      {"text": "18", "correct": false}
+    ]
+  }
+]
